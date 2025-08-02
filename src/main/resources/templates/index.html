@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="fragments/Layout :: head">
+</head>
+<body>
+
+	<nav th:replace="fragments/layout :: navMenu"></nav>
+	<div id="axiosLoadedIndex"></div>
+
+
+	<script th:src="@{/js/main.js?newversion}"></script>
+
+	<script th:src="@{/js/validation.js?newversion}"></script>
+
+
+
+</body>
+</html>

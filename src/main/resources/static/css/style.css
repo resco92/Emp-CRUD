@@ -1,0 +1,97 @@
+/* Container para lista de empregados */
+
+.employees-list-container {
+	margin: 30px auto;
+	max-width: 950px;
+	padding: 24px;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 4px 16px rgba(60, 60, 60, 0.09);
+}
+
+/* Título principal */
+.main-title {
+	text-align: center;
+	margin-bottom: 30px;
+	color: #12355B;
+	font-size: 2rem;
+}
+
+/* Botão adicionar empregado */
+.btn-add-employee {
+	display: inline-block;
+	margin-bottom: 16px;
+	background: #2460a7;
+	color: #fff;
+	padding: 9px 22px;
+	border-radius: 5px;
+	text-decoration: none;
+	font-weight: bold;
+	transition: background .2s;
+}
+
+.btn-add-employee:hover {
+	background: lime;
+	color: #fff;
+}
+
+/* Tabela de empregados */
+.employee-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 1rem;
+	margin-top: 10px;
+}
+
+.employee-table th, .employee-table td {
+	border: 1px solid #c3d0e2;
+	padding: 10px;
+	text-align: center;
+}
+
+.employee-table th {
+	background: #e6eef7;
+	color: #18416b;
+	font-weight: bold;
+}
+
+.action-link {
+	margin: 0 4px;
+	color: #2460a7;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.action-link:hover {
+	text-decoration: underline;
+}
+
+.delete-link {
+	color: #b10c1b;
+	font-weight: bold;
+}
+
+.delete-link:hover {
+	text-decoration: underline;
+}
+
+.employee-table tbody tr:nth-child(even) {
+  background-color: #D6EEEE;
+}
+
+.btn btn-secondary me-2 {
+  background-color:green;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  width: 45px;
+  height: 45px;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-circle-nav:hover {
+  background-color: #495057;
+  transform: scale(1.1);
+}

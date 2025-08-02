@@ -1,0 +1,44 @@
+# Compiled source and build folders
+/target/
+/build/
+
+# Dependency directory (if applicable)
+/node_modules/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# IDE settings (IntelliJ IDEA, Eclipse, VSCode)
+.idea/
+*.iml
+.vscode/
+*.classpath
+.project
+.settings/
+bin/
+out/
+
+# Maven and Gradle wrappers and settings
+.mvn/
+.gradle/
+!gradle-wrapper.jar
+
+# Java class and package files
+*.class
+*.jar
+*.war
+*.ear
+
+# Spring Boot environment and secrets (review before using in production)
+.env
+application.properties
+application.yml
+
+# Misc
+hs_err_pid*

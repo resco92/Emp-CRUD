@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+
+<th:block th:fragment="fragmentContent" class="employees-list-container">
+	<link rel="stylesheet" type="text/css"
+		th:href="@{/css/style.css?newversion}" />
+	<th:block th:if="${employees.size()==0}">
+		<h2>No employees</h2>
+	</th:block>
+	<section th:if="${employees.size()>0}">
+		<h1 class="main-title">Lista de Empregados</h1>
+		<a class="btn-add-employee" onclick="redirectAddEmployeeForm()">Adicionar
+			Novo Empregado</a> 
+			<input type="hidden" id="recordsPerPage" th:value="${recordsPerPage}">
+		<table class="employee-table" id="listingTable">
+			<thead>
+				<tr>
+					<th>ID</th>
+					<th>Nome</th>
+					<th>Apelido</th>
+					<th>Posição</th>
+					<th>Salário</th>
+					<th>Localização</th>
+					<th>Ações</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr th:each="emp : ${employees}">
+					<td th:text="${emp.id}"></td>
+					<td th:text="${emp.firstName}"></td>
+					<td th:text="${emp.lastName}"></td>
+					<td th:text="${emp.position}"></td>
+					<td th:text="${emp.salary}"></td>
+					<td th:text="${emp.location}"></td>
+
+					<td><a th:onclick="redirectUpdateEmployee([[${emp.id}]])"
+						class="action-link">Update</a> <a
+						th:onclick="deleteEmployee([[${emp.id}]])"
+						class="action-link delete-link">Delete</a></td>
+				</tr>
+			</tbody>
+		</table>
+		<div class="d-flex justify-content-end">
+			<button th:onclick="prevPage()" id="btn_prev"
+				class="btn btn-secondary me-2">Prev</button>
+			<span id="page" class="align-self-center"></span>
+			<button th:onclick="nextPage()" id="btn_next"
+				class="btn btn-secondary ms-2">Next</button>
+		</div>
+		<script th:src="@{/js/pagination.js}"></script>
+	</section>
+</th:block>
+
+</html>

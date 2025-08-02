@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+
+
+<th:block th:fragment="fragmentContent" class="employees-list-container">
+
+	<link rel="stylesheet" type="text/css"
+		th:href="@{/css/employeeForm.css?newversion}" />
+
+
+	<section class="employee-form-container">
+		<h1 class="main-title">Update Employee</h1>
+		<form id="employeeForm" class="employee-form">
+			<input type="hidden" name="id" th:value="${currentEmployee.id}" />
+			<div class="form-group">
+				<label for="firstName">Nome:</label> <input type="text"
+					name="firstName" id="firstName" class="form-input"
+					th:value="${currentEmployee.firstName}"> <span
+					class="text-danger" id="firstNameError" style="visibility: hidden;">Min
+					3 letters and max 13 letters</span>
+			</div>
+			<div class="form-group">
+				<label for="lastName">Apelido:</label> <input type="text"
+					name="lastName" id="lastName" class="form-input"
+					th:value="${currentEmployee.lastName}"> <span
+					class="text-danger" id="lastNameError" style="visibility: hidden;">Min
+					3 letters and max 13 letters</span>
+			</div>
+			
+			
+			<div class="form-group">
+				<label for="position" class="form-label">Posição:</label> <select
+					name="position" id="position" class="form-select form-input">
+					<option th:value="''" disabled selected hidden>Escolha uma
+						posição</option>
+					<option th:each="tempPosition : ${positions}"
+						th:value="${tempPosition}" th:text="${tempPosition}" th:selected="${tempPosition.equals(currentEmployee.position)}" ></option>
+				</select> <span class="text-danger small" id="positionError"
+					style="visibility: hidden;"> Selecione uma posição </span>
+			</div>
+			
+			
+			<div class="form-group">
+				<label for="salary">Salário:</label> <input type="number"
+					name="salary" id="salary" class="form-input"
+					th:value="${currentEmployee.salary}"> <span
+					class="text-danger" id="salaryError" style="visibility: hidden;">max
+					5k</span>
+			</div>
+			<div class="form-group">
+				<label for="location">Localização:</label> <input type="text"
+					name="location" id="location" class="form-input"
+					th:value="${currentEmployee.location}"> <span
+					class="text-danger" id="locationError" style="visibility: hidden;">max
+					30 letters</span>
+			</div>
+			<div class="button-group">
+				<button type="button" class="btn btn-primary"
+					th:onclick="saveEmployee()">Save</button>
+				<button type="button" class="btn btn-secondary"
+					onclick="redirectEmployeeList()">Return</button>
+			</div>
+		</form>
+
+	</section>
+</th:block>
+</html>

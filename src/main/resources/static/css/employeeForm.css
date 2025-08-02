@@ -1,0 +1,139 @@
+/* Container geral do formulário */
+.employee-form-container {
+  margin: 40px auto;
+  max-width: 600px;
+  padding: 32px 36px;
+  background: #fff; /* fundo branco */
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(60, 60, 60, 0.09); /* mesma sombra da tabela */
+  border: 1px solid #e5e7eb;
+  color: black;
+}
+
+/* Título principal */
+.main-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+/* Formulário */
+.employee-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Grupo de inputs */
+.form-group {
+  text-align: center;         /* Centra os labels */
+  display: flex;
+  flex-direction: column;
+  align-items: center;        /* Centra os filhos (label + input) */
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.form-label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+  color: #000000;
+}
+
+/* Input estilo Bootstrap */
+.form-input {
+  display: block;
+  width: 60%;
+  margin: 0 auto;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1.5px solid #dc2626; /* vermelho */
+  border-radius: 6px;
+  background-color: #f9fafb;
+  color: #1e293b;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s;
+}
+
+.form-input:focus {
+  border-color: #22c55e;
+  outline: none;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 0.2rem rgba(34, 197, 94, 0.25);
+}
+
+/* Mensagem de erro */
+.text-danger {
+  font-size: 0.88rem;
+  color: #dc2626;
+  min-height: 18px;
+  margin-top: 4px;
+}
+
+/* Grupo de botões */
+.button-group {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+/* Botões */
+.btn {
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+/* Botão primário (azul) */
+.btn-primary {
+  background-color: #2563eb;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #1e40af;
+}
+
+/* Botão secundário (verde claro) */
+.btn-secondary {
+  background-color: #e0f2fe;
+  color: #1e3a8a;
+}
+
+.btn-secondary:hover {
+  background-color: #bae6fd;
+}
+
+/* Responsivo */
+@media (max-width: 640px) {
+  .employees-list-container {
+    padding: 20px 16px;
+    max-width: 96vw;
+  }
+
+  .main-title {
+    font-size: 1.5rem;
+  }
+
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+body {
+  background-color: gray;
+  color: #f3f4f6; /* texto em cinzento claro para contraste */
+}
+
